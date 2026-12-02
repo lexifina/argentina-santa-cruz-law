@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/santa-cruz/acts",
+ "path": "argentina/santa-cruz/acts",
+ "acts": 220,
+ "future_branch": "futuro",
+ "publisher": "Dirección General Boletín Oficial e Imprenta de la Provincia de Santa Cruz",
+ "name": "Santa Cruz",
+ "code": "AR-Z",
+ "language": "es",
+ "coverage": "220 acts, 220 dated versions from 2022-02-03 to 2026-10-22; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2022-02-03",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Dirección General Boletín Oficial e Imprenta de la Provincia de Santa Cruz.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
